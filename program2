@@ -1,0 +1,905 @@
+push o1 0.0
+push o2 0.0
+push o1 0.0
+push o2 0.0
+push o1 0.0
+push o2 0.0
+push o1 0.0
+push o2 0.0
+push o1 1.0
+push o2 1.0
+push o1 1.0
+push o2 1.0
+push o1 1.0
+push o2 0.0
+push o1 0.0
+push o2 1.0
+push o1 0.0
+push o2 0.0
+push o1 0.0
+push o2 1.0
+push o1 0.0
+push o2 0.0
+push o1 1.0
+push o2 0.0
+push o1 0.0
+push o2 0.0
+push o1 1.0
+push o2 0.0
+push o1 0.0
+push o2 1.0
+push o1 0.0
+push o2 0.0
+push o1 0.0
+push o2 1.0
+push o1 0.0
+push o2 0.0
+push o1 1.0
+push o2 1.0
+push o1 1.0
+push o2 1.0
+push o1 1.0
+push o2 0.0
+push o1 0.0
+push o2 0.0
+push o1 0.0
+push o2 0.0
+push o1 0.0
+push o2 0.0
+push o1 0.0
+push w1 -2.718705
+push w1 3.892188
+push w1 2.847949
+push w1 0.708162
+push w1 2.836313
+push w1 4.092054
+push w1 0.796097
+push w1 -2.537543
+push w1 2.499095
+push w1 -0.050000
+push w1 -1.167222
+push w1 -5.511283
+push w1 0.616822
+push w1 -0.102065
+push w1 -2.528586
+push w1 -5.058764
+push w1 1.189035
+push w1 -3.260393
+push w1 -0.117604
+push w1 -0.450000
+push w1 4.398337
+push w1 4.419130
+push w1 -3.594721
+push w1 -1.955356
+push w1 -4.360099
+push w1 0.902229
+push w1 -2.630154
+push w1 0.564484
+push w1 -2.164261
+push w1 0.140000
+push w1 4.827368
+push w2 1.512135
+push w1 -0.798556
+push w2 -19.333567
+push w1 -2.000886
+push w2 15.060353
+push w1 10.287832
+push w2 7.596950
+push w1 -0.461228
+push w2 -9.005036
+push w1 15.526712
+push w2 -15.061815
+push w1 -2.654713
+push w2 13.687140
+push w1 -3.147011
+push w2 -23.424808
+push w1 -2.374947
+push w2 0.722254
+push w1 -13.363682
+push w2 -5.091320
+push w1 1.492020
+push w2 -26.031836
+push w1 5.829000
+push w2 17.118235
+push w1 0.120000
+push w2 1.862959
+push w1 5.829000
+push w2 -10.776561
+push w1 -6.372714
+push w2 -25.266002
+push w1 -10.051694
+push w2 -6.524544
+push w1 -18.103944
+push w2 -5.946639
+push w1 -3.684294
+push w2 8.415715
+push w1 0.683827
+push w2 -3.446076
+push w1 15.526712
+push w2 -8.516979
+push w1 -1.509658
+push w2 13.520030
+push w1 3.682379
+push w2 3.333162
+push w1 1.337636
+push w2 -12.086769
+push w1 -1.815304
+push w2 15.895505
+push w1 10.107579
+push w1 -1.192017
+push w2 26.945900
+push w1 -6.652403
+push w2 6.066485
+push w1 -15.910705
+push w2 17.180111
+push w1 1.026021
+push w2 15.977461
+push w1 -15.647220
+push w2 21.277651
+push w1 -32.479558
+push w2 27.309669
+push w1 -21.832999
+push w2 20.253266
+push w1 -18.711064
+push w2 33.814812
+push w1 -32.559772
+push w2 4.256225
+push w1 -24.227830
+push w2 19.278880
+push w1 -8.963853
+push w2 7.097804
+push w1 -48.969328
+push w2 19.714676
+push w1 0.080000
+push w2 12.367701
+push w1 -48.969328
+push w2 14.444779
+push w1 -18.002943
+push w2 31.350628
+push w1 -29.118888
+push w2 5.282016
+push w1 -20.381004
+push w2 16.918261
+push w1 -8.558109
+push w2 18.986033
+push w1 -21.353316
+push w2 23.761975
+push w1 -32.479558
+push w2 29.897558
+push w1 -27.539095
+push w2 23.158274
+push w1 1.191501
+push w2 24.108359
+push w1 -7.646939
+push w2 5.040694
+push w1 -17.207620
+push w2 14.239005
+push w1 3.608352
+push w1 9.597303
+push w2 4.464786
+push w1 4.450056
+push w2 -2.494910
+push w1 -2.779840
+push w2 -9.728108
+push w1 3.892548
+push w2 2.668934
+push w1 -12.068396
+push w2 -5.178749
+push w1 2.400687
+push w2 19.102712
+push w1 -3.576175
+push w2 -11.701450
+push w1 -3.900749
+push w2 15.400042
+push w1 -15.524177
+push w2 -12.347625
+push w1 -16.028508
+push w2 2.021265
+push w1 -8.125323
+push w2 -6.041935
+push w1 2.521248
+push w2 -8.921162
+push w1 0.280000
+push w2 -0.689627
+push w1 2.521248
+push w2 -14.273470
+push w1 -6.514384
+push w2 20.728206
+push w1 -11.593120
+push w2 -4.851711
+push w1 -15.194703
+push w2 6.375627
+push w1 -8.615508
+push w2 -1.901434
+push w1 -11.448493
+push w2 -8.966753
+push w1 2.400687
+push w2 14.340905
+push w1 -2.956272
+push w2 -15.298016
+push w1 7.361231
+push w2 0.778929
+push w1 -3.195202
+push w2 -9.990824
+push w1 -8.301648
+push w2 -12.440163
+push w1 0.506828
+push w1 -0.325204
+push w2 0.906696
+push w1 3.966764
+push w2 4.439218
+push w1 -0.251072
+push w2 0.668421
+push w1 6.640505
+push w2 8.457860
+push w1 6.156563
+push w2 -14.974347
+push w1 -17.280912
+push w2 -14.869628
+push w1 -8.112535
+push w2 -2.397219
+push w1 18.048462
+push w2 -0.456342
+push w1 -3.393611
+push w2 3.574862
+push w1 11.033620
+push w2 -10.085164
+push w1 -7.054829
+push w2 24.999460
+push w1 -1.380044
+push w2 -32.886248
+push w1 -0.260000
+push w2 8.807747
+push w1 -1.380044
+push w2 -16.694535
+push w1 19.690640
+push w2 -1.279154
+push w1 -2.673267
+push w2 6.138739
+push w1 14.020669
+push w2 -9.189245
+push w1 -5.960624
+push w2 8.463236
+push w1 6.167148
+push w2 -17.879680
+push w1 -17.280912
+push w2 -16.056230
+push w1 -8.101949
+push w2 -4.110576
+push w1 -0.412130
+push w2 1.132793
+push w1 3.299936
+push w2 1.875341
+push w1 -1.465873
+push w2 -0.824214
+push w1 5.382820
+push w1 -1.029628
+push w2 -1.091081
+push w1 -1.367745
+push w2 -5.802285
+push w1 -4.650965
+push w2 -4.398016
+push w1 -5.536391
+push w2 -1.804555
+push w1 4.707484
+push w2 7.046779
+push w1 12.892410
+push w2 4.825809
+push w1 4.278511
+push w2 -1.127979
+push w1 0.938940
+push w2 -3.898553
+push w1 3.297386
+push w2 -1.310910
+push w1 2.490837
+push w2 2.041288
+push w1 1.736599
+push w2 -5.169726
+push w1 4.286405
+push w2 6.662536
+push w1 0.190000
+push w2 -2.691551
+push w1 4.286405
+push w2 4.184361
+push w1 -1.067670
+push w2 -3.974421
+push w1 1.924780
+push w2 -3.068639
+push w1 -2.386260
+push w2 -1.048904
+push w1 0.220156
+push w2 -4.277514
+push w1 5.719089
+push w2 10.507774
+push w1 12.892410
+push w2 5.272481
+push w1 5.290116
+push w2 -0.586614
+push w1 -3.098091
+push w2 -2.719280
+push w1 -1.217163
+push w2 -4.044556
+push w1 -4.010217
+push w2 -3.011891
+push w1 -5.080697
+push w1 3.974279
+push w2 -17.593441
+push w1 14.283702
+push w2 -14.201671
+push w1 10.081056
+push w2 -18.170362
+push w1 6.478067
+push w2 -19.744355
+push w1 18.233638
+push w2 -6.938409
+push w1 9.594107
+push w2 -14.276915
+push w1 20.286439
+push w2 -20.372476
+push w1 14.892356
+push w2 -24.195482
+push w1 24.204270
+push w2 -25.059439
+push w1 16.097069
+push w2 -22.089100
+push w1 15.015337
+push w2 -12.222762
+push w1 15.078101
+push w2 -32.522342
+push w1 -0.500000
+push w2 -30.430575
+push w1 15.078101
+push w2 -14.314528
+push w1 15.342822
+push w2 -24.411930
+push w1 26.791197
+push w2 -17.143776
+push w1 19.551306
+push w2 -19.802871
+push w1 17.101171
+push w2 -22.331181
+push w1 18.861193
+push w2 -12.873948
+push w1 9.594107
+push w2 -17.709777
+push w1 20.913993
+push w2 -25.461979
+push w1 3.241202
+push w2 -19.672745
+push w1 8.897585
+push w2 -22.117334
+push w1 6.330307
+push w2 -22.752343
+push w1 1.606946
+push w1 -2.270960
+push w2 -1.294601
+push w1 0.278002
+push w2 15.557174
+push w1 16.860258
+push w2 10.334056
+push w1 1.364005
+push w2 -0.544286
+push w1 -9.402776
+push w2 -20.303264
+push w1 -28.416703
+push w2 -24.034976
+push w1 -12.097758
+push w2 0.354128
+push w1 6.823478
+push w2 -9.483016
+push w1 8.616401
+push w2 8.933658
+push w1 19.048276
+push w2 -9.850962
+push w1 3.758825
+push w2 11.257365
+push w1 -0.540253
+push w2 -14.642984
+push w1 -0.160000
+push w2 -4.463107
+push w1 -0.540253
+push w2 1.077488
+push w1 7.723087
+push w2 -9.204259
+push w1 9.763764
+push w2 10.023719
+push w1 20.820384
+push w2 -9.219277
+push w1 4.386618
+push w2 -0.560942
+push w1 -9.671083
+push w2 -21.752203
+push w1 -28.416703
+push w2 -25.130986
+push w1 -12.366065
+push w2 -0.015457
+push w1 -2.342477
+push w2 -1.157838
+push w1 0.035030
+push w2 14.467112
+push w1 16.345471
+push w2 10.117889
+push w1 1.211376
+push w1 2.452664
+push w2 3.251847
+push w1 3.411637
+push w2 5.554209
+push w1 4.479504
+push w2 2.640717
+push w1 3.310860
+push w2 0.542255
+push w1 -3.449488
+push w2 -4.907521
+push w1 -7.618868
+push w2 0.386822
+push w1 1.770011
+push w2 1.267143
+push w1 -2.819234
+push w2 8.518173
+push w1 0.452179
+push w2 2.670947
+push w1 -1.720306
+push w2 4.745877
+push w1 -0.384806
+push w2 0.896083
+push w1 1.467535
+push w2 -1.757329
+push w1 0.170000
+push w2 0.286621
+push w1 1.467535
+push w2 -1.147868
+push w1 -2.544959
+push w2 8.164991
+push w1 1.383408
+push w2 3.896887
+push w1 -1.533121
+push w2 4.136798
+push w1 0.377616
+push w2 0.153314
+push w1 -3.585996
+push w2 -5.443030
+push w1 -7.618868
+push w2 -0.404585
+push w1 1.633502
+push w2 1.134100
+push w1 2.548556
+push w2 2.700242
+push w1 2.996484
+push w2 4.328269
+push w1 4.552498
+push w2 2.345010
+push w1 3.174502
+push w1 -4.227168
+push w2 -2.996545
+push w1 -2.636989
+push w2 12.248988
+push w1 8.584693
+push w2 4.649537
+push w1 -2.671164
+push w2 4.838457
+push w1 -4.526068
+push w2 -10.176907
+push w1 -27.824409
+push w2 -14.060469
+push w1 -5.166139
+push w2 6.854111
+push w1 -1.727551
+push w2 -6.736801
+push w1 3.347536
+push w2 9.201401
+push w1 8.240096
+push w2 -5.623431
+push w1 -1.182286
+push w2 6.408452
+push w1 -4.544102
+push w2 -8.238370
+push w1 -0.090000
+push w2 -5.708089
+push w1 -4.544102
+push w2 3.878171
+push w1 0.203695
+push w2 -7.385764
+push w1 3.995468
+push w2 8.278410
+push w1 9.612248
+push w2 -6.032309
+push w1 0.264826
+push w2 6.298360
+push w1 -4.741392
+push w2 -10.938234
+push w1 -27.824409
+push w2 -14.581712
+push w1 -5.381463
+push w2 8.073929
+push w1 -3.162764
+push w2 -1.525528
+push w1 -0.236197
+push w2 13.171979
+push w1 10.501351
+push w2 5.880469
+push w1 -1.362712
+push w1 0.000000
+push w2 0.000000
+push w1 0.000000
+push w2 0.000000
+push w1 0.000000
+push w2 0.000000
+push w1 0.000000
+push w2 0.000000
+push w1 0.000000
+push w2 0.000000
+push w1 0.000000
+push w2 0.000000
+push w1 0.000000
+push w2 0.000000
+push w1 0.000000
+push w2 0.000000
+push w1 0.000000
+push w2 0.000000
+push w1 0.000000
+push w2 0.000000
+push w1 0.000000
+push w2 0.000000
+push w1 0.000000
+push w2 0.000000
+push w1 0.000000
+push w2 0.000000
+push w1 0.000000
+push w2 0.000000
+push w1 0.000000
+push w2 0.000000
+push w1 0.000000
+push w2 0.000000
+push w1 0.000000
+push w2 0.000000
+push w1 0.000000
+push w2 0.000000
+push w1 0.000000
+push w2 0.000000
+push w1 0.000000
+push w2 0.000000
+push w1 0.000000
+push w2 0.000000
+push w1 0.000000
+push w2 0.000000
+push w1 0.000000
+push w2 0.000000
+push w1 0.000000
+push w2 0.000000
+push w1 0.000000
+e
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1
+pop
+pop
+e o1
+reset o1o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1
+pop
+pop
+e o1
+reset o1o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1
+pop
+pop
+e o1
+reset o1o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1
+pop
+pop
+e o1
+reset o1o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1
+pop
+pop
+e o1
+reset o1o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1
+pop
+pop
+e o1
+reset o1o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1
+pop
+pop
+e o1
+reset o1o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1
+pop
+pop
+e o1
+reset o1o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1
+pop
+pop
+e o1
+reset o1o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1w2o2
+pop w1o1
+pop
+pop
+e o1
+next o1o2
+pop w1o1
+pop w1o1
+pop w1o1
+pop w1o1
+pop w1o1
+pop w1o1
+pop w1o1
+pop w1o1
+pop w1o1
+pop w1o1
+pop
+pop
+e o1
+reset o1
+pop w1o1
+pop w1o1
+pop w1o1
+pop w1o1
+pop w1o1
+pop w1o1
+pop w1o1
+pop w1o1
+pop w1o1
+pop w1o1
+pop
+pop
+e o1
+reset o1
+pop w1o1
+pop w1o1
+pop w1o1
+pop w1o1
+pop w1o1
+pop w1o1
+pop w1o1
+pop w1o1
+pop w1o1
+pop w1o1
+pop
+pop
+e o1
+next o1
+pop o1
+pop o1
+pop o1

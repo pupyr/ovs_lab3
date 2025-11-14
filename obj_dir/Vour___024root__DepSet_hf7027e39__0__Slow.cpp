@@ -1,0 +1,44 @@
+// Verilated -*- C++ -*-
+// DESCRIPTION: Verilator output: Design implementation internals
+// See Vour.h for the primary calling header
+
+#include "Vour__pch.h"
+#include "Vour__Syms.h"
+#include "Vour___024root.h"
+
+#ifdef VL_DEBUG
+VL_ATTR_COLD void Vour___024root___dump_triggers__stl(Vour___024root* vlSelf);
+#endif  // VL_DEBUG
+
+VL_ATTR_COLD void Vour___024root___eval_triggers__stl(Vour___024root* vlSelf) {
+    (void)vlSelf;  // Prevent unused variable warning
+    Vour__Syms* const __restrict vlSymsp VL_ATTR_UNUSED = vlSelf->vlSymsp;
+    VL_DEBUG_IF(VL_DBG_MSGF("+    Vour___024root___eval_triggers__stl\n"); );
+    auto &vlSelfRef = std::ref(*vlSelf).get();
+    // Body
+    vlSelfRef.__VstlTriggered.set(0U, (IData)(vlSelfRef.__VstlFirstIteration));
+#ifdef VL_DEBUG
+    if (VL_UNLIKELY(vlSymsp->_vm_contextp__->debug())) {
+        Vour___024root___dump_triggers__stl(vlSelf);
+    }
+#endif
+}
+
+VL_ATTR_COLD void Vour___024root___stl_sequent__TOP__0(Vour___024root* vlSelf);
+VL_ATTR_COLD void Vour___024root____Vm_traceActivitySetAll(Vour___024root* vlSelf);
+VL_ATTR_COLD void Vour_storage_stack___stl_sequent__TOP__our__DOT__fetch_i__DOT__exec_top_i__DOT__storage_stack_i1__0(Vour_storage_stack* vlSelf);
+VL_ATTR_COLD void Vour_storage_stack___stl_sequent__TOP__our__DOT__fetch_i__DOT__exec_top_i__DOT__storage_stack_i2__0(Vour_storage_stack* vlSelf);
+
+VL_ATTR_COLD void Vour___024root___eval_stl(Vour___024root* vlSelf) {
+    (void)vlSelf;  // Prevent unused variable warning
+    Vour__Syms* const __restrict vlSymsp VL_ATTR_UNUSED = vlSelf->vlSymsp;
+    VL_DEBUG_IF(VL_DBG_MSGF("+    Vour___024root___eval_stl\n"); );
+    auto &vlSelfRef = std::ref(*vlSelf).get();
+    // Body
+    if ((1ULL & vlSelfRef.__VstlTriggered.word(0U))) {
+        Vour___024root___stl_sequent__TOP__0(vlSelf);
+        Vour___024root____Vm_traceActivitySetAll(vlSelf);
+        Vour_storage_stack___stl_sequent__TOP__our__DOT__fetch_i__DOT__exec_top_i__DOT__storage_stack_i1__0((&vlSymsp->TOP__our__DOT__fetch_i__DOT__exec_top_i__DOT__storage_stack_i1));
+        Vour_storage_stack___stl_sequent__TOP__our__DOT__fetch_i__DOT__exec_top_i__DOT__storage_stack_i2__0((&vlSymsp->TOP__our__DOT__fetch_i__DOT__exec_top_i__DOT__storage_stack_i2));
+    }
+}
